@@ -3,3 +3,7 @@ dist/
 .DS_Store
 *.log
 .vite
+.replit
+replit.nix
+generated-icon.png
+template.html
